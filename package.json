@@ -1,0 +1,33 @@
+{
+  "name": "squarespace-scraper-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for extracting Squarespace Commerce catalogs, variants, and pricing via Apify.",
+  "type": "module",
+  "main": "cli.js",
+  "bin": {
+    "squarespace-scraper-mcp": "cli.js"
+  },
+  "files": [
+    "cli.js",
+    "lib",
+    "mcp.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apify",
+    "ai-agents",
+    "squarespace",
+    "ecommerce",
+    "catalog",
+    "boutique"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jvondev/squarespace-scraper-mcp.git"
+  },
+  "homepage": "https://apify.com/jvon/squarespace-scraper"
+}
