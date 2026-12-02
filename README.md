@@ -1,6 +1,6 @@
 # squarespace-scraper-mcp
 
-MCP server for extracting Squarespace Commerce catalogs, variants, and pricing via Apify.
+MCP server for Squarespace Commerce catalogs, variants, and pricing via Apify.
 
 - Actor page & pricing: [jvon/squarespace-scraper](https://apify.com/jvon/squarespace-scraper)
 - Transport: Apify Standby HTTP with async run fallback

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jvondev/squarespace-scraper-mcp",
+  "title": "Squarespace Product Scraper: Catalogs, Variants & Stock",
+  "description": "MCP server for Squarespace Commerce catalogs, variants, and pricing via Apify.",
+  "repository": {
+    "url": "https://github.com/jvondev/squarespace-scraper-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "squarespace-scraper-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token from Console -> Settings -> Integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jvon--squarespace-scraper.apify.actor/mcp"
+    }
+  ]
+}
